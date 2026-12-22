@@ -3,13 +3,13 @@
 LOGIN = "alexarevalo9"
 
 PALETTE = {
-    "back": "#1C1438",  # page
-    "light": "#FFFFFF",  # text and grid on the page
-    "muted": "#D3CCE8",  # secondary text on the page
-    "paper": "#FAF8FF",  # cards
-    "ink": "#1C1438",  # text on cards
-    "accent": "#7C4DEB",  # frame, card edges, labels
-    "highlight": "#5EEAD4",  # current year, cursor, paw
+    "back": "#12302A",  # page
+    "light": "#FBF6E9",  # text and grid on the page
+    "muted": "#CFD8C8",  # secondary text on the page
+    "paper": "#FBF6E9",  # cards
+    "ink": "#12302A",  # text on cards
+    "accent": "#C2491D",  # frame, card edges, labels
+    "highlight": "#F2B84B",  # current year, cursor, paw
 }
 
 TITLE = "DEVELOPER BRIEF"
