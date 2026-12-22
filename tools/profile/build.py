@@ -22,8 +22,8 @@ HERE = Path(__file__).parent
 ROOT = HERE.parents[1]
 ASSETS = ROOT / "assets"
 
-BACK, LIGHT, MUTED, PAPER, INK, ACCENT, HIGHLIGHT = (
-    c.PALETTE[role] for role in ("back", "light", "muted", "paper", "ink", "accent", "highlight"))
+BACK, LIGHT, MUTED, PAPER, INK, ACCENT, LABEL, HIGHLIGHT = (
+    c.PALETTE[role] for role in ("back", "light", "muted", "paper", "ink", "accent", "label", "highlight"))
 PAGE, MARGIN, RAIL = 840, 40, 14
 FONTS = {"stencil": HERE / "fonts/AllertaStencil-Regular.ttf", "type": HERE / "fonts/SpecialElite-Regular.ttf"}
 METRICS = {name: TTFont(path) for name, path in FONTS.items()}
@@ -177,8 +177,9 @@ def header():
     s.add(f'<circle cx="{left + 34}" cy="{middle}" r="10" fill="{BACK}" stroke="{MUTED}" stroke-width="2"/>')
     y = top + 56
     for i, line in enumerate(c.TAG):
-        for shift, fill in ((1.2, MUTED), (0, INK)):
-            s.text(left + 76 + shift, y + shift, line, "stencil", 34 if i == 0 else 21, fill, fit=300)
+        for shift, opacity in ((1.2, 0.33), (0, 1)):
+            s.text(left + 76 + shift, y + shift, line, "stencil", 34 if i == 0 else 21, fit=300,
+                   extra=f'opacity="{opacity}"')
         y += 38 if i == 0 else 32
     s.add(paw(left + width - 62, top + 48, 1, ACCENT))
     s.add(ecuador_flag(left + width - 95, top + 108))
@@ -256,14 +257,14 @@ def project_card(index, name, brief, repo):
     s.add(f'<path d="M{x + 20} 118H{x + width - 20}" stroke="{INK}" stroke-opacity=".25"/>')
     facts = [f"{repo[k]} {k[:-1] if repo[k] == 1 else k}".upper() for k in ("stars", "forks")]
     facts.append(" / ".join(repo["languages"]).upper())
-    s.text(x + 20, 137, " · ".join(filter(None, facts)), size=12, fill=ACCENT, fit=width - 40)
+    s.text(x + 20, 137, " · ".join(filter(None, facts)), size=12, fill=LABEL, fit=width - 40)
     return s.svg()
 
 
 def stack():
     draft, y = Slice(0), 116
     for label, items in c.STACK:
-        draft.text(MARGIN + 24, y, label, "stencil", 14, ACCENT, spacing=1)
+        draft.text(MARGIN + 24, y, label, "stencil", 14, LABEL, spacing=1)
         y = draft.paragraph(MARGIN + 160, y, items, 560, 15, 22) + 6
     panel = y - 88
     s = Slice(math.ceil((80 + panel + 20) / 40) * 40)
