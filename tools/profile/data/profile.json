@@ -1,0 +1,135 @@
+{
+ "profile": {
+  "name": "Alex Arevalo",
+  "headline": "AI Engineer | Full Stack (TypeScript, Next.js, Agents, RAG, MCP)",
+  "target_role": "AI Engineer",
+  "summary": "I build AI agents, LLM-powered apps and the full stack behind them with TypeScript.",
+  "location": "Quito, Ecuador"
+ },
+ "links": {
+  "site": "https://alexarevalo.dev",
+  "github": "https://github.com/alexarevalo9",
+  "linkedin": "https://www.linkedin.com/in/alexarevalo9",
+  "x": "https://x.com/arevaloalex9"
+ },
+ "stack": [
+  {
+   "label": "Languages",
+   "items": [
+    "TypeScript",
+    "JavaScript",
+    "Python",
+    "Dart",
+    "HTML5",
+    "CSS3"
+   ]
+  },
+  {
+   "label": "AI",
+   "items": [
+    "AI agents",
+    "Model Context Protocol",
+    "Mastra",
+    "OpenAI API"
+   ]
+  },
+  {
+   "label": "Frontend",
+   "items": [
+    "React",
+    "Next.js",
+    "Redux",
+    "Apollo GraphQL",
+    "Tailwind CSS",
+    "MUI",
+    "Sass",
+    "Storybook"
+   ]
+  },
+  {
+   "label": "Mobile",
+   "items": [
+    "Flutter",
+    "React Native"
+   ]
+  },
+  {
+   "label": "Backend",
+   "items": [
+    "Node.js",
+    "NestJS",
+    "FastAPI",
+    "GraphQL",
+    "Prisma",
+    "Strapi"
+   ]
+  },
+  {
+   "label": "Data",
+   "items": [
+    "PostgreSQL",
+    "MongoDB",
+    "Firebase"
+   ]
+  },
+  {
+   "label": "Infra",
+   "items": [
+    "AWS",
+    "Docker",
+    "Ansible"
+   ]
+  },
+  {
+   "label": "Testing",
+   "items": [
+    "Jest",
+    "Testing Library"
+   ]
+  },
+  {
+   "label": "Tools",
+   "items": [
+    "Git",
+    "GitHub",
+    "GitLab",
+    "npm",
+    "VS Code",
+    "tmux",
+    "Arch Linux"
+   ]
+  }
+ ],
+ "artifacts": [
+  {
+   "name": "TickTick MCP Server",
+   "one_liner": "MCP server that lets AI assistants manage TickTick tasks, projects and habits.",
+   "repo": "https://github.com/alexarevalo9/ticktick-mcp-server"
+  },
+  {
+   "name": "AI Finance Agent",
+   "one_liner": "AI financial advisor: guided profiles, health analysis and recommendations.",
+   "repo": "https://github.com/alexarevalo9/ai-finance-agent"
+  },
+  {
+   "name": "Menu AI",
+   "one_liner": "Generates menus from a list of foods, their weight and your weight goals.",
+   "repo": "https://github.com/alexarevalo9/menu-ai"
+  },
+  {
+   "name": "Edu Chatbot",
+   "one_liner": "WhatsApp chatbot that answers math and general knowledge questions for students.",
+   "repo": "https://github.com/alexarevalo9/edu-chatbot"
+  },
+  {
+   "name": "PoliGas iOS",
+   "one_liner": "iOS app for ordering cooking gas cylinders for home delivery.",
+   "repo": "https://github.com/alexarevalo9/poli-gas-ios"
+  },
+  {
+   "name": "Ansible Setup Tools",
+   "one_liner": "Sets up a full development machine automatically with Ansible.",
+   "repo": "https://github.com/alexarevalo9/ansible-setup-tools"
+  }
+ ]
+}

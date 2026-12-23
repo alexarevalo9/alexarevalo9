@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-21",
+ "as_of": "2026-12-23",
  "created": "2019-01-17",
  "followers": 17,
  "repos": 16,
@@ -41,21 +41,21 @@
     "Python"
    ]
   },
+  "poli-gas-ios": {
+   "url": "https://github.com/alexarevalo9/poli-gas-ios",
+   "stars": 1,
+   "forks": 0,
+   "languages": [
+    "Objective-C",
+    "Swift"
+   ]
+  },
   "ansible-setup-tools": {
    "url": "https://github.com/alexarevalo9/ansible-setup-tools",
    "stars": 4,
    "forks": 0,
    "languages": [
     "Shell"
-   ]
-  },
-  "dotfiles": {
-   "url": "https://github.com/alexarevalo9/dotfiles",
-   "stars": 1,
-   "forks": 0,
-   "languages": [
-    "Shell",
-    "Perl"
    ]
   }
  },
@@ -444,6 +444,7 @@
   "2026-12-09": 5,
   "2026-12-10": 3,
   "2026-12-14": 9,
-  "2026-12-15": 31
+  "2026-12-15": 31,
+  "2026-12-22": 3
  }
 }

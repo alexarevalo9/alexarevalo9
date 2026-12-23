@@ -1,6 +1,18 @@
-"""Everything written by hand on the profile. Edit this file, then run build.py."""
+"""What the profile says. Facts come from the portfolio through data/profile.json (see sync.py).
 
-LOGIN = "alexarevalo9"
+Only what is specific to GitHub is written here: colours, labels, focus and sign-off.
+"""
+
+import json
+from pathlib import Path
+
+_data = json.loads((Path(__file__).parent / "data" / "profile.json").read_text())
+_profile, _links = _data["profile"], _data["links"]
+
+LOGIN = _links["github"].rstrip("/").split("/")[-1]
+NAME = _profile["name"]
+HEADLINE = _profile["headline"]
+BIO = _profile["summary"]
 
 PALETTE = {
     "back": "#0D1B33",  # page
@@ -14,43 +26,22 @@ PALETTE = {
 }
 
 TITLE = "DEVELOPER BRIEF"
-TAG = ["ALEX AREVALO", "@ALEXAREVALO9", "FULL STACK DEVELOPER", "QUITO, ECUADOR"]
+TAG = [NAME.upper(), f"@{LOGIN.upper()}", HEADLINE.split(" (")[0].upper(), _profile["location"].upper()]
 
 LINKS = [  # (file, label, url)
-    ("link-portfolio", "PORTFOLIO", "https://alexarevalo.dev"),
-    ("link-linkedin", "LINKEDIN", "https://www.linkedin.com/in/alexarevalo9/"),
-    ("link-twitter", "TWITTER", "https://twitter.com/arevaloalex9"),
-    ("link-repos", "ALL REPOS", "https://github.com/alexarevalo9?tab=repositories"),
+    ("link-portfolio", "PORTFOLIO", _links["site"]),
+    ("link-linkedin", "LINKEDIN", _links["linkedin"]),
+    ("link-twitter", "X / TWITTER", _links["x"]),
+    ("link-repos", "ALL REPOS", f"{_links['github']}?tab=repositories"),
 ]
 
-HEADLINE = "FULL STACK DEVELOPER | AI-ASSISTED APPS | AUTOMATION TOOLS"
-BIO = "I build AI-assisted apps and automation tools with modern LLMs and agent frameworks."
-
 FOCUS = [  # (heading, detail)
-    ("BUILDING", "AI-assisted apps and automation tools"),
+    ("BUILDING", "AI agents, LLM-powered apps and automation tools"),
     ("LEARNING", "Advanced TypeScript, best practices and domain-driven design"),
     ("ASK ME ABOUT", "TypeScript, Dart, React, Next.js, NestJS and Flutter"),
 ]
 
-PROJECTS = {  # repository -> brief; keep the count even, cards sit two per row
-    "ticktick-mcp-server": "MCP server that lets AI assistants manage TickTick tasks, projects and habits.",
-    "ai-finance-agent": "AI financial advisor: guided profiles, health analysis and recommendations.",
-    "menu-ai": "Generates menus from a list of foods, their weight and your weight goals.",
-    "edu-chatbot": "WhatsApp chatbot that answers math and general knowledge questions for students.",
-    "ansible-setup-tools": "Sets up a full development machine automatically with Ansible.",
-    "dotfiles": "My personal development environment configuration.",
-}
-
-STACK = [
-    ("LANGUAGES", "TypeScript, JavaScript, Python, Dart, HTML5, CSS3"),
-    ("AI", "Model Context Protocol, Mastra, OpenAI API"),
-    ("FRONTEND", "React, Next.js, Redux, Apollo GraphQL, Tailwind CSS, MUI, Sass, Storybook"),
-    ("MOBILE", "Flutter, React Native"),
-    ("BACKEND", "Node.js, NestJS, FastAPI, GraphQL, Prisma, Strapi"),
-    ("DATA", "PostgreSQL, MongoDB, Firebase"),
-    ("INFRA", "AWS, Docker, Ansible"),
-    ("TESTING", "Jest, Testing Library"),
-    ("TOOLS", "Git, GitHub, GitLab, npm, VS Code, tmux, Arch Linux"),
-]
+PROJECTS = {a["repo"].rstrip("/").split("/")[-1]: a["one_liner"] for a in _data["artifacts"]}  # repository -> brief
+STACK = [(group["label"].upper(), ", ".join(group["items"])) for group in _data["stack"]]
 
 SIGN_OFF = "Fun fact: I love cats."
