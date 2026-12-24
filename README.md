@@ -4,12 +4,12 @@
 <a href="https://alexarevalo.dev"><img src="./assets/link-portfolio.svg" alt="PORTFOLIO" width="25%" align="top"></a><a href="https://www.linkedin.com/in/alexarevalo9"><img src="./assets/link-linkedin.svg" alt="LINKEDIN" width="25%" align="top"></a><a href="https://x.com/arevaloalex9"><img src="./assets/link-twitter.svg" alt="X / TWITTER" width="25%" align="top"></a><a href="https://github.com/alexarevalo9?tab=repositories"><img src="./assets/link-repos.svg" alt="ALL REPOS" width="25%" align="top"></a>
 <img src="./assets/about.svg" alt="AI Engineer | Full Stack (TypeScript, Next.js, Agents, RAG, MCP). I build AI agents, LLM-powered apps and the full stack behind them with TypeScript." width="100%" align="top">
 <img src="./assets/focus.svg" alt="Current focus. BUILDING: AI agents, LLM-powered apps and automation tools. LEARNING: Advanced TypeScript, best practices and domain-driven design. ASK ME ABOUT: TypeScript, Dart, React, Next.js, NestJS and Flutter" width="100%" align="top">
-<img src="./assets/record.svg" alt="Track record: 17 followers, 95 stars, 16 public repositories, 78 public pull requests merged, 1,533 contributions" width="100%" align="top">
+<img src="./assets/record.svg" alt="Track record: 17 followers, 95 stars, 16 public repositories, 83 public pull requests merged, 1,561 contributions" width="100%" align="top">
 <img src="./assets/projects.svg" alt="Projects" width="100%" align="top">
 <a href="https://github.com/alexarevalo9/ticktick-mcp-server"><img src="./assets/project-1.svg" alt="ticktick-mcp-server: MCP server that lets AI assistants manage TickTick tasks and projects." width="50%" align="top"></a><a href="https://github.com/alexarevalo9/ai-finance-agent"><img src="./assets/project-2.svg" alt="ai-finance-agent: Guided AI chat that turns a financial profile into a health report." width="50%" align="top"></a>
 <a href="https://github.com/alexarevalo9/menu-ai"><img src="./assets/project-3.svg" alt="menu-ai: Turns the ingredients you have at home into a recipe with a photo." width="50%" align="top"></a><a href="https://github.com/alexarevalo9/edu-chatbot"><img src="./assets/project-4.svg" alt="edu-chatbot: WhatsApp chatbot that answers math and general knowledge questions for students." width="50%" align="top"></a>
 <a href="https://github.com/alexarevalo9/poli-gas-ios"><img src="./assets/project-5.svg" alt="poli-gas-ios: iOS app for ordering cooking gas cylinders for home delivery." width="50%" align="top"></a><a href="https://github.com/alexarevalo9/ansible-setup-tools"><img src="./assets/project-6.svg" alt="ansible-setup-tools: Sets up a full development machine automatically with Ansible." width="50%" align="top"></a>
-<img src="./assets/stack.svg" alt="Tech stack. LANGUAGES: TypeScript, JavaScript, Python, Dart, HTML5, CSS3. AI: AI agents, Model Context Protocol, Mastra, OpenAI API. FRONTEND: React, Next.js, Redux, Apollo GraphQL, Tailwind CSS, MUI, Sass, Storybook. MOBILE: Flutter, React Native. BACKEND: Node.js, NestJS, FastAPI, GraphQL, Prisma, Strapi. DATA: PostgreSQL, MongoDB, Firebase. INFRA: AWS, Docker, Ansible. TESTING: Jest, Testing Library. TOOLS: Git, GitHub, GitLab, npm, VS Code, tmux, Arch Linux" width="100%" align="top">
+<img src="./assets/stack.svg" alt="Tech stack. LANGUAGES: TypeScript, JavaScript, Python, Dart, HTML5, CSS3. AI: AI agents, Model Context Protocol, Mastra, OpenAI API. FRONTEND: React, Next.js, Redux, Apollo GraphQL, Tailwind CSS, MUI, Sass, Storybook. MOBILE: React Native, Flutter. BACKEND: Node.js, NestJS, FastAPI, GraphQL, Prisma, Strapi. DATA: PostgreSQL, MongoDB, Firebase. INFRA: AWS, Docker, Ansible. TESTING: Jest, Testing Library. TOOLS: Git, GitHub, GitLab, npm, VS Code, tmux, Arch Linux" width="100%" align="top">
 <img src="./assets/footer.svg" alt="Fun fact: I love cats. End of brief." width="100%" align="top">
 </div>
 
@@ -32,7 +32,7 @@ I build AI agents, LLM-powered apps and the full stack behind them with TypeScri
 - **Languages:** TypeScript, JavaScript, Python, Dart, HTML5, CSS3
 - **AI:** AI agents, Model Context Protocol, Mastra, OpenAI API
 - **Frontend:** React, Next.js, Redux, Apollo GraphQL, Tailwind CSS, MUI, Sass, Storybook
-- **Mobile:** Flutter, React Native
+- **Mobile:** React Native, Flutter
 - **Backend:** Node.js, NestJS, FastAPI, GraphQL, Prisma, Strapi
 - **Data:** PostgreSQL, MongoDB, Firebase
 - **Infra:** AWS, Docker, Ansible

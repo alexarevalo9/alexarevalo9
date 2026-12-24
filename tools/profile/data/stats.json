@@ -1,10 +1,10 @@
 {
- "as_of": "2026-12-23",
+ "as_of": "2026-12-24",
  "created": "2019-01-17",
  "followers": 17,
  "repos": 16,
  "stars": 95,
- "merged": 78,
+ "merged": 83,
  "projects": {
   "ticktick-mcp-server": {
    "url": "https://github.com/alexarevalo9/ticktick-mcp-server",
@@ -12,7 +12,7 @@
    "forks": 20,
    "languages": [
     "TypeScript",
-    "Dockerfile"
+    "JavaScript"
    ]
   },
   "ai-finance-agent": {
@@ -450,6 +450,7 @@
   "2026-12-10": 3,
   "2026-12-14": 9,
   "2026-12-15": 31,
-  "2026-12-22": 7
+  "2026-12-22": 8,
+  "2026-12-23": 27
  }
 }
